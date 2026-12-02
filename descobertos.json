@@ -2,28 +2,22 @@
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 34,
   "paginas_descobertas": 34,
-  "streams_descobertos": 3,
-  "streams_ativos": 3,
+  "streams_descobertos": 2,
+  "streams_ativos": 2,
   "canais": [
     {
-      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
+      "name": "Fox Kids está de volta ao vivo pelo Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
+      "source": "https://www.batistaplay.net/blog/fox-kids-esta-de-volta-ao-vivo-pelo-batista-play-mvzu8s2d"
     },
     {
-      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
+      "name": "Fox Kids está de volta ao vivo pelo Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
-    },
-    {
-      "name": "Política de Privacidade",
-      "category": "Geral",
-      "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/politica-de-privacidade"
+      "source": "https://www.batistaplay.net/blog/fox-kids-esta-de-volta-ao-vivo-pelo-batista-play-mvzu8s2d"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-01 01:13:42 UTC"
+  "atualizado_em": "2026-12-02 01:23:14 UTC"
 }
