@@ -6,16 +6,16 @@
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "ISTV - A TV dos clássicos!",
+      "name": "Religiosos",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/istv-a-tv-dos-classicos-mvpitao6"
+      "source": "https://www.batistaplay.net/categoria/religiosos"
     },
     {
-      "name": "ISTV - A TV dos clássicos!",
+      "name": "Religiosos",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/istv-a-tv-dos-classicos-mvpitao6"
+      "source": "https://www.batistaplay.net/categoria/religiosos"
     },
     {
       "name": "Termos de Serviço",
@@ -25,5 +25,5 @@
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-12 05:14:37 UTC"
+  "atualizado_em": "2026-12-12 21:40:03 UTC"
 }
