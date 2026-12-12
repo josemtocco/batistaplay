@@ -6,24 +6,24 @@
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "Internacional",
+      "name": "ISTV - A TV dos clássicos!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/categoria/internacional"
+      "source": "https://www.batistaplay.net/blog/istv-a-tv-dos-classicos-mvpitao6"
     },
     {
-      "name": "Internacional",
+      "name": "ISTV - A TV dos clássicos!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/categoria/internacional"
+      "source": "https://www.batistaplay.net/blog/istv-a-tv-dos-classicos-mvpitao6"
     },
     {
-      "name": "Siga o Batista Play nas Redes Sociais",
+      "name": "Termos de Serviço",
       "category": "Geral",
       "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/redes-sociais"
+      "source": "https://www.batistaplay.net/page/termos-de-servico"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-11 08:56:19 UTC"
+  "atualizado_em": "2026-12-12 05:14:37 UTC"
 }
