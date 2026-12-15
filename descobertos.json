@@ -2,22 +2,28 @@
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 35,
   "paginas_descobertas": 73,
-  "streams_descobertos": 2,
-  "streams_ativos": 2,
+  "streams_descobertos": 3,
+  "streams_ativos": 3,
   "canais": [
     {
-      "name": "Política de Privacidade",
+      "name": "Blog",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/page/politica-de-privacidade"
+      "source": "https://www.batistaplay.net/blog"
+    },
+    {
+      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
+      "category": "Geral",
+      "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
+      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
     },
     {
       "name": "Política de Privacidade",
       "category": "Geral",
-      "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
+      "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
       "source": "https://www.batistaplay.net/page/politica-de-privacidade"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-14 03:23:58 UTC"
+  "atualizado_em": "2026-12-15 00:44:05 UTC"
 }
