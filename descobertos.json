@@ -6,18 +6,18 @@
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "TV Aberta",
+      "name": "Envie sua Mensagem",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/categoria/tv-aberta"
+      "source": "https://www.batistaplay.net/page/contato"
     },
     {
-      "name": "TV Aberta",
+      "name": "Envie sua Mensagem",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/categoria/tv-aberta"
+      "source": "https://www.batistaplay.net/page/contato"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-16 16:45:46 UTC"
+  "atualizado_em": "2026-12-16 23:47:27 UTC"
 }
