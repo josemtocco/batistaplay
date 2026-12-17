@@ -1,23 +1,23 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 75,
+  "paginas_descobertas": 76,
   "streams_descobertos": 3,
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
+      "name": "Conheça a Clouding TV - a sua opção de entretenimento",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
+      "source": "https://www.batistaplay.net/blog/conheca-a-clouding-tv-a-sua-opcao-de-entretenimento-mw1dug5s"
     },
     {
-      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
+      "name": "Conheça a Clouding TV - a sua opção de entretenimento",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
+      "source": "https://www.batistaplay.net/blog/conheca-a-clouding-tv-a-sua-opcao-de-entretenimento-mw1dug5s"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-17 04:50:56 UTC"
+  "atualizado_em": "2026-12-17 12:28:50 UTC"
 }
