@@ -2,22 +2,22 @@
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
   "paginas_descobertas": 75,
-  "streams_descobertos": 2,
+  "streams_descobertos": 3,
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "Envie sua Mensagem",
+      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/page/contato"
+      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
     },
     {
-      "name": "Envie sua Mensagem",
+      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/page/contato"
+      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-16 23:47:27 UTC"
+  "atualizado_em": "2026-12-17 04:50:56 UTC"
 }
