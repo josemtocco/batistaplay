@@ -1,23 +1,29 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 77,
-  "streams_descobertos": 2,
-  "streams_ativos": 2,
+  "paginas_descobertas": 76,
+  "streams_descobertos": 3,
+  "streams_ativos": 3,
   "canais": [
     {
-      "name": "Já Viu TV - Onde o povo se vê!",
+      "name": "Fox Kids está de volta ao vivo pelo Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/ja-viu-tv-onde-o-povo-se-ve-mvpivnqw"
+      "source": "https://www.batistaplay.net/blog/fox-kids-esta-de-volta-ao-vivo-pelo-batista-play-mvzu8s2d"
     },
     {
-      "name": "Já Viu TV - Onde o povo se vê!",
+      "name": "Fox Kids está de volta ao vivo pelo Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/ja-viu-tv-onde-o-povo-se-ve-mvpivnqw"
+      "source": "https://www.batistaplay.net/blog/fox-kids-esta-de-volta-ao-vivo-pelo-batista-play-mvzu8s2d"
+    },
+    {
+      "name": "Política de Privacidade",
+      "category": "Geral",
+      "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
+      "source": "https://www.batistaplay.net/page/politica-de-privacidade"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-19 20:55:37 UTC"
+  "atualizado_em": "2026-12-20 03:51:32 UTC"
 }
