@@ -1,21 +1,21 @@
 {
   "site": "https://www.batistaplay.net/",
-  "paginas_analisadas": 36,
-  "paginas_descobertas": 75,
-  "streams_descobertos": 4,
+  "paginas_analisadas": 20,
+  "paginas_descobertas": 44,
+  "streams_descobertos": 3,
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "ISTV - A TV dos clássicos!",
+      "name": "Dúvidas Frequentes e Ajuda",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/istv-a-tv-dos-classicos-mvpitao6"
+      "source": "https://www.batistaplay.net/page/duvidas"
     },
     {
-      "name": "ISTV - A TV dos clássicos!",
+      "name": "Dúvidas Frequentes e Ajuda",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/istv-a-tv-dos-classicos-mvpitao6"
+      "source": "https://www.batistaplay.net/page/duvidas"
     },
     {
       "name": "Termos de Serviço",
@@ -25,5 +25,5 @@
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-20 11:42:36 UTC"
+  "atualizado_em": "2026-12-20 16:55:20 UTC"
 }
