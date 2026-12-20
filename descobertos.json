@@ -1,29 +1,23 @@
 {
   "site": "https://www.batistaplay.net/",
-  "paginas_analisadas": 20,
-  "paginas_descobertas": 44,
+  "paginas_analisadas": 36,
+  "paginas_descobertas": 78,
   "streams_descobertos": 3,
-  "streams_ativos": 3,
+  "streams_ativos": 2,
   "canais": [
     {
-      "name": "Dúvidas Frequentes e Ajuda",
+      "name": "Lucas TV - Uma ótima opção para você",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/page/duvidas"
+      "source": "https://www.batistaplay.net/blog/lucas-tv-uma-otima-opcao-para-voce-mvqzddrs"
     },
     {
-      "name": "Dúvidas Frequentes e Ajuda",
+      "name": "Lucas TV - Uma ótima opção para você",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/page/duvidas"
-    },
-    {
-      "name": "Termos de Serviço",
-      "category": "Geral",
-      "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/termos-de-servico"
+      "source": "https://www.batistaplay.net/blog/lucas-tv-uma-otima-opcao-para-voce-mvqzddrs"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-20 16:55:20 UTC"
+  "atualizado_em": "2026-12-20 21:09:39 UTC"
 }
