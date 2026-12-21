@@ -1,23 +1,23 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 78,
-  "streams_descobertos": 3,
+  "paginas_descobertas": 75,
+  "streams_descobertos": 2,
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "Lucas TV - Uma ótima opção para você",
+      "name": "Latina Sat - uma boa opção de entretenimento para você se divertir!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/lucas-tv-uma-otima-opcao-para-voce-mvqzddrs"
+      "source": "https://www.batistaplay.net/blog/latina-sat-uma-boa-opcao-de-entretenimento-para-voce-se-divertir-mvsol4nj"
     },
     {
-      "name": "Lucas TV - Uma ótima opção para você",
+      "name": "Latina Sat - uma boa opção de entretenimento para você se divertir!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/lucas-tv-uma-otima-opcao-para-voce-mvqzddrs"
+      "source": "https://www.batistaplay.net/blog/latina-sat-uma-boa-opcao-de-entretenimento-para-voce-se-divertir-mvsol4nj"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-20 21:09:39 UTC"
+  "atualizado_em": "2026-12-21 04:14:13 UTC"
 }
