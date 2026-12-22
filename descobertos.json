@@ -2,22 +2,22 @@
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
   "paginas_descobertas": 76,
-  "streams_descobertos": 3,
+  "streams_descobertos": 2,
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "Mudança na grade de canais do Batista Play",
+      "name": "Fox Kids está de volta ao vivo pelo Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
+      "source": "https://www.batistaplay.net/blog/fox-kids-esta-de-volta-ao-vivo-pelo-batista-play-mvzu8s2d"
     },
     {
-      "name": "Mudança na grade de canais do Batista Play",
+      "name": "Fox Kids está de volta ao vivo pelo Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
+      "source": "https://www.batistaplay.net/blog/fox-kids-esta-de-volta-ao-vivo-pelo-batista-play-mvzu8s2d"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-22 13:34:51 UTC"
+  "atualizado_em": "2026-12-22 22:46:49 UTC"
 }
