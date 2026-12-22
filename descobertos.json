@@ -1,29 +1,23 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 75,
+  "paginas_descobertas": 76,
   "streams_descobertos": 3,
-  "streams_ativos": 3,
+  "streams_ativos": 2,
   "canais": [
     {
-      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
+      "name": "Mudança na grade de canais do Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
+      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
     },
     {
-      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
+      "name": "Mudança na grade de canais do Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
-    },
-    {
-      "name": "Política de Privacidade",
-      "category": "Geral",
-      "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/politica-de-privacidade"
+      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-22 00:07:13 UTC"
+  "atualizado_em": "2026-12-22 13:34:51 UTC"
 }
