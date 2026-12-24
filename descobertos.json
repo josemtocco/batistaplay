@@ -1,23 +1,23 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 76,
+  "paginas_descobertas": 79,
   "streams_descobertos": 2,
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "Latina Sat - uma boa opção de entretenimento para você se divertir!",
+      "name": "Conheça a BSTV Online - um dos nossos canais parceiros!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/latina-sat-uma-boa-opcao-de-entretenimento-para-voce-se-divertir-mvsol4nj"
+      "source": "https://www.batistaplay.net/blog/conheca-a-bstv-online-um-dos-nossos-canais-parceiros-mvwoix2s"
     },
     {
-      "name": "Latina Sat - uma boa opção de entretenimento para você se divertir!",
+      "name": "Conheça a BSTV Online - um dos nossos canais parceiros!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/latina-sat-uma-boa-opcao-de-entretenimento-para-voce-se-divertir-mvsol4nj"
+      "source": "https://www.batistaplay.net/blog/conheca-a-bstv-online-um-dos-nossos-canais-parceiros-mvwoix2s"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-23 22:37:38 UTC"
+  "atualizado_em": "2026-12-24 05:03:46 UTC"
 }
