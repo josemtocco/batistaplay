@@ -1,29 +1,29 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 84,
+  "paginas_descobertas": 75,
   "streams_descobertos": 3,
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "Batista Play completa 1 ano no ar! Confira o ranking dos 25 canais mais assistidos da plataforma!",
+      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/batista-play-completa-1-ano-no-ar-confira-o-ranking-dos-25-canais-mais-assistidos-da-plataforma-mxi3ng7j"
+      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
     },
     {
-      "name": "Batista Play completa 1 ano no ar! Confira o ranking dos 25 canais mais assistidos da plataforma!",
+      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/batista-play-completa-1-ano-no-ar-confira-o-ranking-dos-25-canais-mais-assistidos-da-plataforma-mxi3ng7j"
+      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
     },
     {
-      "name": "Termos de Serviço",
+      "name": "Siga o Batista Play nas Redes Sociais",
       "category": "Geral",
       "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/termos-de-servico"
+      "source": "https://www.batistaplay.net/page/redes-sociais"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-24 13:20:22 UTC"
+  "atualizado_em": "2026-12-24 22:31:25 UTC"
 }
