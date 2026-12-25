@@ -1,29 +1,29 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 75,
-  "streams_descobertos": 3,
+  "paginas_descobertas": 78,
+  "streams_descobertos": 4,
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "Canal do Usuário completa seu primeiro mês com mais de 4,3 mil visualizações e quase 1.000 espectadores únicos!",
+      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/canal-do-usuario-completa-seu-primeiro-mes-com-mais-de-4-3-mil-visualizacoes-e-quase-1-000-espectadores-unicos-mw5japro"
+      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
     },
     {
-      "name": "Canal do Usuário completa seu primeiro mês com mais de 4,3 mil visualizações e quase 1.000 espectadores únicos!",
+      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/canal-do-usuario-completa-seu-primeiro-mes-com-mais-de-4-3-mil-visualizacoes-e-quase-1-000-espectadores-unicos-mw5japro"
+      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
     },
     {
-      "name": "Política de Privacidade",
+      "name": "Termos de Serviço",
       "category": "Geral",
       "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/politica-de-privacidade"
+      "source": "https://www.batistaplay.net/page/termos-de-servico"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-25 13:09:46 UTC"
+  "atualizado_em": "2026-12-25 22:31:22 UTC"
 }
