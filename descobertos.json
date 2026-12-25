@@ -2,20 +2,20 @@
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
   "paginas_descobertas": 75,
-  "streams_descobertos": 5,
+  "streams_descobertos": 3,
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "Conheça a BSTV Online - um dos nossos canais parceiros!",
+      "name": "Canal do Usuário completa seu primeiro mês com mais de 4,3 mil visualizações e quase 1.000 espectadores únicos!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/conheca-a-bstv-online-um-dos-nossos-canais-parceiros-mvwoix2s"
+      "source": "https://www.batistaplay.net/blog/canal-do-usuario-completa-seu-primeiro-mes-com-mais-de-4-3-mil-visualizacoes-e-quase-1-000-espectadores-unicos-mw5japro"
     },
     {
-      "name": "Conheça a BSTV Online - um dos nossos canais parceiros!",
+      "name": "Canal do Usuário completa seu primeiro mês com mais de 4,3 mil visualizações e quase 1.000 espectadores únicos!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/conheca-a-bstv-online-um-dos-nossos-canais-parceiros-mvwoix2s"
+      "source": "https://www.batistaplay.net/blog/canal-do-usuario-completa-seu-primeiro-mes-com-mais-de-4-3-mil-visualizacoes-e-quase-1-000-espectadores-unicos-mw5japro"
     },
     {
       "name": "Política de Privacidade",
@@ -25,5 +25,5 @@
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-25 04:52:00 UTC"
+  "atualizado_em": "2026-12-25 13:09:46 UTC"
 }
