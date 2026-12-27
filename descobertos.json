@@ -1,23 +1,23 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 78,
+  "paginas_descobertas": 75,
   "streams_descobertos": 2,
   "streams_ativos": 2,
   "canais": [
     {
-      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
+      "name": "Mudança na grade de canais do Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
+      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
     },
     {
-      "name": "Conheça, acesse e divirta-se com a programação da Rede Brasil de Televisão",
+      "name": "Mudança na grade de canais do Batista Play",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/conheca-acesse-e-divirta-se-com-a-programacao-da-rede-brasil-de-televisao-mvu6yyjz"
+      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-26 21:26:55 UTC"
+  "atualizado_em": "2026-12-27 04:36:06 UTC"
 }
