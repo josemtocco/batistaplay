@@ -1,29 +1,29 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 74,
-  "streams_descobertos": 7,
+  "paginas_descobertas": 75,
+  "streams_descobertos": 3,
   "streams_ativos": 3,
   "canais": [
     {
-      "name": "Mudança na grade de canais do Batista Play",
+      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
+      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
     },
     {
-      "name": "Mudança na grade de canais do Batista Play",
+      "name": "Como funciona a parceria com o Batista Play - Passo a passo",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/mudanca-na-grade-de-canais-do-batista-play-mxq78g3g"
+      "source": "https://www.batistaplay.net/blog/como-funciona-a-parceria-com-o-batista-play-passo-a-passo-mw5k4oqa"
     },
     {
-      "name": "Termos de Serviço",
+      "name": "Política de Privacidade",
       "category": "Geral",
       "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
-      "source": "https://www.batistaplay.net/page/termos-de-servico"
+      "source": "https://www.batistaplay.net/page/politica-de-privacidade"
     }
   ],
   "erros": [],
-  "atualizado_em": "2026-12-29 23:10:15 UTC"
+  "atualizado_em": "2026-12-30 05:10:58 UTC"
 }
