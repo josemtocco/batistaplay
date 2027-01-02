@@ -1,23 +1,29 @@
 {
   "site": "https://www.batistaplay.net/",
   "paginas_analisadas": 36,
-  "paginas_descobertas": 76,
-  "streams_descobertos": 2,
-  "streams_ativos": 2,
+  "paginas_descobertas": 77,
+  "streams_descobertos": 4,
+  "streams_ativos": 3,
   "canais": [
     {
-      "name": "Já Viu TV - Onde o povo se vê!",
+      "name": "Canal do Usuário completa seu primeiro mês com mais de 4,3 mil visualizações e quase 1.000 espectadores únicos!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/main_stream.m3u8",
-      "source": "https://www.batistaplay.net/blog/ja-viu-tv-onde-o-povo-se-ve-mvpivnqw"
+      "source": "https://www.batistaplay.net/blog/canal-do-usuario-completa-seu-primeiro-mes-com-mais-de-4-3-mil-visualizacoes-e-quase-1-000-espectadores-unicos-mw5japro"
     },
     {
-      "name": "Já Viu TV - Onde o povo se vê!",
+      "name": "Canal do Usuário completa seu primeiro mês com mais de 4,3 mil visualizações e quase 1.000 espectadores únicos!",
       "category": "Geral",
       "url": "https://video11.logicahost.com.br/canaldousuario/canaldousuario/playlist.m3u8",
-      "source": "https://www.batistaplay.net/blog/ja-viu-tv-onde-o-povo-se-ve-mvpivnqw"
+      "source": "https://www.batistaplay.net/blog/canal-do-usuario-completa-seu-primeiro-mes-com-mais-de-4-3-mil-visualizacoes-e-quase-1-000-espectadores-unicos-mw5japro"
+    },
+    {
+      "name": "Termos de Serviço",
+      "category": "Geral",
+      "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
+      "source": "https://www.batistaplay.net/page/termos-de-servico"
     }
   ],
   "erros": [],
-  "atualizado_em": "2027-01-02 05:01:30 UTC"
+  "atualizado_em": "2027-01-02 13:07:20 UTC"
 }
